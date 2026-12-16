@@ -100,7 +100,7 @@
 					/>
 					<ProjectCard
 						categories={['iOS', 'Android']}
-						url="/apps/crescendo"
+						url="https://lipsum.fun"
 						name="Crescendo"
 						description="A practice journal for musicians — record every take, study a reference, and prepare for the stage."
 						date="Jun 2026 — Present"
